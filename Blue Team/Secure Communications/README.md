@@ -21,9 +21,9 @@ These projects examines secure communication technologies used to protect sensit
 
 ## Project Files
 
-<a href="/Cybersecurity-Portfolio/Blue Team/Secure Communications/Using public key encryption for email .pdf" target="_blank" download>📄 Using Public Key Encryption for Email</a>
+<a href="/Cybersecurity-Portfolio/Blue Team/Secure Communications/Using public key encryption for email .pdf" target="_blank">📄 Using Public Key Encryption for Email</a>
 
-<a href="/Cybersecurity-Portfolio/Blue Team/Secure Communications/implementing common protocols and services.pdf" target="_blank" download>📄 Implementing Common Protocols and Services</a>
+<a href="/Cybersecurity-Portfolio/Blue Team/Secure Communications/implementing common protocols and services.pdf" target="_blank">📄 Implementing Common Protocols and Services</a>
 
 ---
 
