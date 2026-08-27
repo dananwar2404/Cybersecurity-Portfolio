@@ -21,8 +21,8 @@ These projects examines secure communication technologies used to protect sensit
 
 ## Project Files
 
-- 📄 [Using Public Key Encryption for Email](./Using%20public%20key%20encryption%20for%20email%20.pdf)
-- 📄 [Implementing Common Protocols and Services](./implementing%20common%20protocols%20and%20services.pdf)
+- 📄 [Using Public Key Encryption for Email](./Using%20public%20key%20encryption%20for%20email%20.pdf ':ignore')
+- 📄 [Implementing Common Protocols and Services](./implementing%20common%20protocols%20and%20services.pdf ':ignore')
 
 ---
 
