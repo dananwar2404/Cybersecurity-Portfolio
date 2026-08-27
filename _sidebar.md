@@ -54,12 +54,12 @@
   * [<i class="fa-solid fa-desktop sidebar-icon"></i> Operating System Forensics](/Digital%20Forensics/Operating%20System%20Forensics/)
   * [<i class="fa-solid fa-image sidebar-icon"></i> Steganography & Media Forensics](/Digital%20Forensics/Steganography%20and%20media%20Forensics/)
 
- * <span class="sidebar-section incident-section">
+* <span class="sidebar-section incident-section">
   <i class="fa-solid fa-triangle-exclamation sidebar-icon"></i>
   Incident & Malware Response
   </span>
 
   * [<i class="fa-solid fa-skull-crossbones sidebar-icon"></i> Disastrous DNS Poisoning Lab](Incident%20and%20Malware%20Response/Disastrous%20DNS%20poisoning%20lab.pdf)
-  * [<i class="fa-solid fa-chart-line-down sidebar-icon"></i> Network Anomalies Lab](Incident%20and%20Malware%20Response/Network%20anomalies%20lab.pdf)
+  * [<i class="fa-solid fa-diagram-project sidebar-icon"></i> Network Anomalies Lab](Incident%20and%20Malware%20Response/Network%20anomalies%20lab.pdf)
   * [<i class="fa-solid fa-bug sidebar-icon"></i> Analyzing Attack Artifacts](Incident%20and%20Malware%20Response/analyzing%20attack%20artifacts.pdf)
   * [<i class="fa-solid fa-file-lines sidebar-icon"></i> Lengthy Logs](Incident%20and%20Malware%20Response/lengthy%20logs.pdf)
