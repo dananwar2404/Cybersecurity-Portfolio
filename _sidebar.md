@@ -53,6 +53,7 @@
   * [<i class="fa-solid fa-network-wired sidebar-icon"></i> Network Forensics](/Digital%20Forensics/Network%20Forensics/)
   * [<i class="fa-solid fa-desktop sidebar-icon"></i> Operating System Forensics](/Digital%20Forensics/Operating%20System%20Forensics/)
   * [<i class="fa-solid fa-image sidebar-icon"></i> Steganography & Media Forensics](/Digital%20Forensics/Steganography%20and%20media%20Forensics/)
+
  * <span class="sidebar-section incident-section">
   <i class="fa-solid fa-triangle-exclamation sidebar-icon"></i>
   Incident & Malware Response
