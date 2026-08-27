@@ -21,9 +21,11 @@ These projects explore offensive security techniques used by penetration testers
 
 ## Project Files
 
-- 📄 [Breaking WEP, WPA and Decrypting Traffic](./Breaking%20WEP,WPA%20and%20decrypting%20traffic.pdf)
-- 📄 [Remote and Local Exploitation](./Remote%20and%20local%20exploitation.pdf)
-- 📄 [Crafting and Deploying Malware Using Remote Access Trojans](./crafting%20and%20deploying%20malware%20using%20Remote%20Access%20Trojans.pdf)
+<a href="/Cybersecurity-Portfolio/Red%20Teaming/Offensive%20operations/Breaking%20WEP,WPA%20and%20decrypting%20traffic.pdf" target="_blank">📄 Breaking WEP, WPA and Decrypting Traffic</a>
+
+<a href="/Cybersecurity-Portfolio/Red%20Teaming/Offensive%20operations/Remote%20and%20local%20exploitation.pdf" target="_blank">📄 Remote and Local Exploitation</a>
+
+<a href="/Cybersecurity-Portfolio/Red%20Teaming/Offensive%20operations/crafting%20and%20deploying%20malware%20using%20Remote%20access%20trojan.pdf" target="_blank">📄 Crafting and Deploying Malware Using Remote Access Trojans</a>
 
 ---
 
