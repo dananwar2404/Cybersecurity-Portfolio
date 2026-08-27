@@ -21,7 +21,7 @@ This project focuses on securing operating systems through system hardening tech
 
 ## Project Files
 
-<a href="/Cybersecurity-Portfolio/Blue Team/System Hardening/patching, securing and configuring anti-virus.pdf" target="_blank" download>📄 Patching, Securing and Configuring Anti-Virus</a>
+<a href="/Cybersecurity-Portfolio/Blue Team/System Hardening/patching, securing and configuring anti-virus.pdf" target="_blank">📄 Patching, Securing and Configuring Anti-Virus</a>
 
 ---
 
