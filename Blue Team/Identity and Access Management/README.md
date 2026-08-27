@@ -21,7 +21,9 @@ This project explores the implementation and management of Identity and Access M
 
 -## Project Files
 
-- 📄 [Using Enterprise Active Directory](./Using%20enterprise%20active%20directory.pdf)
+## Project Files
+
+<a href="/Cybersecurity-Portfolio/Blue Team/Identity and Access Management/Using enterprise active directory.pdf" target="_blank">📄 Using Enterprise Active Directory</a>
 
 ---
 
