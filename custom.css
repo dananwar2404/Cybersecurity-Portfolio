@@ -19,13 +19,18 @@
 html, body {
     min-height: 100vh;
 }
+html {
+    background:
+        radial-gradient(ellipse at 85% 15%, rgba(111, 66, 193, 0.15), transparent 70%),
+        radial-gradient(ellipse at 15% 85%, rgba(212, 175, 55, 0.06), transparent 70%),
+        #0d0b14 !important;
+    background-attachment: fixed !important;
+    background-repeat: no-repeat !important;
+    background-size: cover !important;
+}
 
 body {
-    background:
-        radial-gradient(circle at 85% 15%, rgba(111, 66, 193, 0.12), transparent 65%),
-        radial-gradient(circle at 15% 85%, rgba(212, 175, 55, 0.05), transparent 55%),
-        var(--background) !important;
-    background-attachment: fixed;
+    background: transparent !important;
     color: var(--text);
 }
 
