@@ -72,18 +72,18 @@ body {
    ========================================= */
 
 .sidebar {
-    width: 380px;
+    width: 300px;
     /* Top padding increased to 76px to keep hamburger icon from overlapping search bar */
     padding: 76px 16px 24px 16px;
-    background: linear-gradient(
+      background: linear-gradient(
         180deg,
-        rgba(23, 18, 32, 0.95) 0%,
-        rgba(13, 11, 20, 0.98) 100%
+        rgba(23, 18, 32, 0.65) 0%,
+        rgba(13, 11, 20, 0.75) 100%
     );
-    border-right: 1px solid rgba(212, 175, 55, 0.15);
-    box-shadow: 10px 0 30px rgba(0, 0, 0, 0.5);
-    backdrop-filter: blur(12px);
-
+    border-right: 1px solid rgba(212, 175, 55, 0.25);
+    box-shadow: 5px 0 25px rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
     /* Animation originating from hamburger button center (top-left) */
     transform-origin: 37px 37px;
     transform: scale(1) translate(0, 0);
@@ -100,7 +100,7 @@ body.close .sidebar {
 }
 
 .content {
-    left: 380px;
+    left: 300px;
     transition: left 0.4s cubic-bezier(0.16, 1, 0.3, 1);
     background: transparent !important;
 }
