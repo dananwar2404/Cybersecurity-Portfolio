@@ -1,8 +1,33 @@
 /* Homepage only — uses the existing purple and gold theme. */
-.markdown-section .portfolio-home {color:var(--text); min-width:0;}
+.markdown-section .portfolio-home {
+    color: var(--text);
+    min-width: 0;
+    background: transparent;
+}
 .portfolio-home *, .portfolio-home *::before, .portfolio-home *::after {box-sizing:border-box;}
-.portfolio-home .ph-hero {position:relative; overflow:hidden; isolation:isolate; padding:clamp(22px,4vw,48px); border:1px solid #67488a; border-radius:18px; background:linear-gradient(135deg,#21182e,#110e1b);}
-.ph-hero::before {content:""; position:absolute; z-index:-1; inset:-70%; background:radial-gradient(ellipse at 65% 40%,rgba(168,85,247,.23),transparent 35%),radial-gradient(ellipse at 30% 65%,rgba(212,175,55,.13),transparent 30%); animation:ph-glow 12s ease-in-out infinite alternate; pointer-events:none;}
+.portfolio-home .ph-hero {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    padding: clamp(22px, 4vw, 48px);
+    border: 1px solid rgba(212, 175, 55, 0.16);
+    border-radius: 18px;
+    background: rgba(23, 18, 32, 0.68);
+    backdrop-filter: blur(14px);
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.22);
+}
+.ph-hero::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: -45%;
+    background:
+        radial-gradient(ellipse at 65% 40%, rgba(168, 85, 247, 0.16), transparent 40%),
+        radial-gradient(ellipse at 30% 65%, rgba(212, 175, 55, 0.10), transparent 36%);
+    animation: ph-glow 14s ease-in-out infinite alternate;
+    pointer-events: none;
+    filter: blur(18px);
+}
 @keyframes ph-glow {to {transform:translate(9%, -7%) rotate(12deg);}}
 .ph-status {color:var(--soft-gold); font:700 .72rem Consolas,monospace; letter-spacing:1.5px; display:flex; align-items:center; gap:9px;}
 .ph-status span {width:8px;height:8px;border-radius:50%;background:var(--soft-gold);box-shadow:0 0 12px var(--gold);}
@@ -17,7 +42,19 @@
 .ph-stats,.ph-grid,.ph-domains,.ph-skills,.ph-credentials {display:grid;gap:14px;margin:20px 0 30px;}
 .ph-stats,.ph-domains {grid-template-columns:repeat(3,minmax(0,1fr));}
 .ph-grid,.ph-skills,.ph-credentials {grid-template-columns:repeat(2,minmax(0,1fr));}
-.ph-stats>div,.ph-domains>div,.ph-skills>div,.ph-credentials>div,.markdown-section .ph-card {background:linear-gradient(145deg,#21182e,#171220);border:1px solid #49365f;border-radius:12px;padding:18px;min-width:0;}
+.ph-stats > div,
+.ph-domains > div,
+.ph-skills > div,
+.ph-credentials > div,
+.markdown-section .ph-card {
+    background: rgba(31, 24, 46, 0.58);
+    border: 1px solid rgba(168, 85, 247, 0.18);
+    border-radius: 12px;
+    padding: 18px;
+    min-width: 0;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.14);
+}
 .ph-stats>div {display:flex;flex-direction:column;gap:6px;}
 .ph-stats strong {color:var(--soft-gold);font:700 2rem Consolas,monospace;}
 .ph-stats span,.ph-credentials span {color:var(--muted);font-size:.85rem;}
