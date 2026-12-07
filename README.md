@@ -1,59 +1,42 @@
-# Daniyal Anwar
-
-**AI Cybersecurity • Digital Forensics & Incident Response • Malware Analysis & Response • Blue Teaming  • Red Teaming  • Databases & Data Mining**
-
----
-
-Welcome to my cybersecurity portfolio!
-
-This portfolio showcases hands-on cybersecurity projects spanning artificial intelligence, incident response, malware analysis, digital forensics, threat intelligence, defensive security, offensive security, and secure software development. Each project includes the investigation methodology, technical analysis, tools used, findings, and recommendations.
-
-# Portfolio Overview
-
-| Domain | Projects |
-|---------|---------|
-| 🤖 AI Security | Machine Learning, LLM Security, AI Threat Detection |
-| 🚨 Incident Response | Investigations, DFIR, Case Studies |
-| 🔬 Malware Analysis | Static & Dynamic Analysis |
-| 🛡️ Blue Team | Hardening, Detection, Monitoring |
-| ⚔️ Red Team | Offensive Operations |
-| 🌐 Threat Intelligence | MITRE ATT&CK, Adversary Analysis |
-| 💾 Digital Forensics | Artifact Analysis & Evidence Collection |
-| 📈 Data Mining | SQL, Analytics, Machine Learning |
-
-## Programming
-- Python
-- SQL
-- JavaScript
-- TypeScript
-- PowerShell
-- Bash
-
-## AI & Machine Learning
-- Google Gemini
-- TensorFlow.js
-- IBM Watson Studio
-- Prompt Engineering
-
-## Cybersecurity
-- Incident Response
-- Malware Analysis
-- Threat Hunting
-- Digital Forensics
-- Network Analysis
-- Risk Management
-
-## Tools
-- Wireshark
-- Nmap
-- Burp Suite
-- WPScan
-- ANY.RUN
-- Git
-- Linux
-- Windows
-
-## Frameworks
-- MITRE ATT&CK
-- NIST RMF
-- OWASP Top 10
+<div class="portfolio-home">
+<section class="ph-hero" aria-labelledby="ph-name">
+  <div class="ph-status"><span></span> PORTFOLIO / SECURITY OPERATIONS</div>
+  <h1 id="ph-name">Daniyal Anwar</h1>
+  <div class="ph-role" data-role>Security Operations &amp; Detection Engineering</div>
+  <p>Cybersecurity and IT operations professional focused on threat detection, incident response, cloud security, AI security, and endpoint defense. Explore hands-on investigations, security engineering projects, and technical case studies.</p>
+  <div class="ph-actions"><a href="#/?id=featured-projects">Explore projects <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a><a href="Mohammed_Anwar_Resume.pdf" target="_blank" rel="noopener">View resume <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div>
+</section>
+<div class="ph-stats">
+  <div><strong>09</strong><span>Technical domains</span></div>
+  <div><strong>07</strong><span>Completed credentials</span></div>
+  <div><strong>06</strong><span>Programming &amp; scripting languages</span></div>
+</div>
+<h2 id="featured-projects">Featured Projects</h2>
+<p class="ph-kicker">Explore selected investigations and security solutions.</p>
+<div class="ph-filters" role="group" aria-label="Filter featured projects">
+  <button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="ai" aria-pressed="false">AI Security</button><button type="button" data-filter="dfir" aria-pressed="false">DFIR</button><button type="button" data-filter="intel" aria-pressed="false">Threat Intelligence</button>
+</div>
+<div class="ph-grid" data-projects>
+  <a class="ph-card" data-category="ai" href="#/AI%20Cybersecurity%20Projects/PhishShield%20AI/"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i><h3>PhishShield AI</h3><p>AI-assisted phishing analysis, risk scoring and infrastructure checks.</p><div class="ph-tags"><span>Gemini</span><span>TensorFlow</span><span>STIX 2.1</span></div><span class="ph-link">Explore project →</span></a>
+  <a class="ph-card" data-category="dfir" href="#/Incident%20and%20Malware%20Response/"><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i><h3>Incident Response</h3><p>Security investigations, incident reconstruction and response workflows.</p><div class="ph-tags"><span>DFIR</span><span>PCAP</span><span>DNS</span></div><span class="ph-link">Explore project →</span></a>
+  <a class="ph-card" data-category="dfir" href="#/Malware%20Analysis/"><i class="fa-solid fa-virus" aria-hidden="true"></i><h3>AsyncRAT Malware Analysis</h3><p>Isolated malware investigation, indicators of compromise and mitigation.</p><div class="ph-tags"><span>Malware</span><span>IOCs</span><span>MITRE ATT&amp;CK</span></div><span class="ph-link">Explore project →</span></a>
+  <a class="ph-card" data-category="intel" href="#/Threat%20Intelligence/"><i class="fa-solid fa-crosshairs" aria-hidden="true"></i><h3>Equifax Threat Intelligence</h3><p>Case-based threat intelligence and adversary analysis.</p><div class="ph-tags"><span>Threat intelligence</span><span>Case study</span></div><span class="ph-link">Explore project →</span></a>
+</div>
+<h2>Technical Domains</h2>
+<div class="ph-domains">
+  <div><i class="fa-solid fa-microchip"></i>AI Security</div><div><i class="fa-solid fa-shield"></i>Blue Team</div><div><i class="fa-solid fa-bolt"></i>Red Team</div><div><i class="fa-solid fa-fingerprint"></i>Digital Forensics</div><div><i class="fa-solid fa-virus"></i>Malware Analysis</div><div><i class="fa-solid fa-crosshairs"></i>Threat Intelligence</div><div><i class="fa-solid fa-triangle-exclamation"></i>Incident Response</div><div><i class="fa-solid fa-chart-line"></i>Data Mining</div><div><i class="fa-solid fa-database"></i>Database Systems</div>
+</div>
+<h2>Technical Skills</h2>
+<div class="ph-skills">
+  <div><h3>Security Operations</h3><div class="ph-tags"><span>Microsoft Sentinel</span><span>Wazuh</span><span>Defender XDR</span><span>Splunk</span><span>KQL</span><span>Incident Response</span><span>Threat Hunting</span><span>Malware Analysis</span><span>Digital Forensics</span><span>Risk Management</span></div></div>
+  <div><h3>Cloud &amp; Identity</h3><div class="ph-tags"><span>Azure</span><span>Entra ID</span><span>RBAC</span><span>Log Analytics</span></div></div>
+  <div><h3>Programming &amp; Scripting</h3><div class="ph-tags"><span>Python</span><span>SQL</span><span>JavaScript</span><span>TypeScript</span><span>PowerShell</span><span>Bash</span></div></div>
+  <div><h3>AI &amp; Machine Learning</h3><div class="ph-tags"><span>Gemini</span><span>TensorFlow.js</span><span>IBM Watson Studio</span><span>Prompt Engineering</span></div></div>
+  <div><h3>Tools &amp; Systems</h3><div class="ph-tags"><span>Wireshark</span><span>Nmap</span><span>Burp Suite</span><span>WPScan</span><span>ANY.RUN</span><span>Git</span><span>Linux</span><span>Windows</span><span>Network Analysis</span></div></div>
+  <div><h3>Frameworks</h3><div class="ph-tags"><span>MITRE ATT&amp;CK</span><span>NIST RMF</span><span>OWASP Top 10</span></div></div>
+</div>
+<h2>Certifications &amp; Credentials</h2>
+<div class="ph-credentials">
+  <div><strong>AWS Certified Cloud Practitioner</strong><span>2026</span></div><div><strong>Google Cybersecurity Professional Certificate</strong><span>2026</span></div><div><strong>Qualys VMDR</strong><span>2026</span></div><div><strong>Qualys PCI Compliance</strong><span>2026</span></div><div><strong>Cisco Junior Cybersecurity Analyst</strong><span>2026</span></div><div><strong>Fortinet Certified Associate – FortiGate Operator</strong><span>2024</span></div><div><strong>ISO/IEC 27001 Information Security Associate</strong><span>2024</span></div><div><strong>CompTIA Security+</strong><span>In progress</span></div>
+</div>
+</div>
