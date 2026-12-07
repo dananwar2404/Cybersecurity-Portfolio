@@ -78,7 +78,8 @@ left: 16px;
 bottom: 16px;
 height: auto;
 border-radius: 18px;
-
+display: flex;
+flex-direction: column;
     /* Top padding increased to 76px to keep hamburger icon from overlapping search bar */
     padding: 76px 16px 24px 16px;
       background: linear-gradient(
@@ -118,10 +119,11 @@ body.close .content {
 
 /* Brand Header / Title */
 .app-name {
+    order: -2;
+    flex-shrink: 0;
     margin: 18px 0 24px !important;
     text-align: center;
 }
-
 .app-name-link {
     display: flex;
     flex-direction: column;
@@ -169,6 +171,8 @@ body.close .content {
 
 /* Modern Minimalist Search Input */
 .search {
+    order: -1;
+    flex-shrink: 0;
     position: relative !important;
     top: auto !important;
     margin-top: 4px !important;
