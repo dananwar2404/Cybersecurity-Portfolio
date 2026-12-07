@@ -73,6 +73,12 @@ body {
 
 .sidebar {
     width: 340px;
+   top: 16px;
+left: 16px;
+bottom: 16px;
+height: auto;
+border-radius: 18px;
+border: 1px solid rgba(168, 85, 247, 0.25);
     /* Top padding increased to 76px to keep hamburger icon from overlapping search bar */
     padding: 76px 16px 24px 16px;
       background: linear-gradient(
@@ -100,7 +106,7 @@ body.close .sidebar {
 }
 
 .content {
-    left: 340px;
+    left: 372px;
     transition: left 0.4s cubic-bezier(0.16, 1, 0.3, 1);
     background: transparent !important;
 }
@@ -230,21 +236,21 @@ position: relative !important;
     align-items: center;
     width: 100%;
     padding: 12px 10px;
-    margin: 8px 0;
+    margin: 4px 0;
     box-sizing: border-box;
-    background: rgba(111, 66, 193, 0.10);
-    border: 1px solid rgba(168, 85, 247, 0.15);
-    border-radius: 8px;
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 10px;
     color: var(--soft-gold);
     font-weight: 600;
     cursor: pointer;
-    transition: all 0.25s ease;
+    transition: all 0.3s ease;
 }
 
 .sidebar-nav .collapsible-section:hover {
-    background: rgba(111, 66, 193, 0.22);
-    border-color: var(--gold);
-    box-shadow: 0 0 12px rgba(168, 85, 247, 0.15);
+    background: rgba(111, 66, 193, 0.15);
+    border-color: rgba(212, 175, 55, 0.25);
+    box-shadow: 0 0 15px rgba(168, 85, 247, 0.10);
 }
 
 .sidebar-nav .section-chevron {
@@ -327,8 +333,8 @@ position: relative !important;
 
 .sidebar-toggle {
     position: fixed !important;
-    top: 16px !important;
-    left: 16px !important;
+    ttop: 28px !important;
+left: 28px !important;
     bottom: auto !important;
     z-index: 10000;
     width: 42px;
