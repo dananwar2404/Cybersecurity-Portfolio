@@ -223,7 +223,65 @@ position: relative !important;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
 }
 
-/* Sidebar Icons */
+/* Collapsible Sidebar Categories */
+
+.sidebar-nav .collapsible-section {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 12px 10px;
+    margin: 8px 0;
+    box-sizing: border-box;
+    background: rgba(111, 66, 193, 0.10);
+    border: 1px solid rgba(168, 85, 247, 0.15);
+    border-radius: 8px;
+    color: var(--soft-gold);
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.sidebar-nav .collapsible-section:hover {
+    background: rgba(111, 66, 193, 0.22);
+    border-color: var(--gold);
+    box-shadow: 0 0 12px rgba(168, 85, 247, 0.15);
+}
+
+.sidebar-nav .section-chevron {
+    margin-left: auto;
+    padding-left: 8px;
+    font-size: 11px;
+    color: var(--soft-gold);
+    transition: transform 0.3s ease;
+}
+
+.sidebar-nav .section-expanded .section-chevron {
+    transform: rotate(90deg);
+}
+
+.sidebar-nav .section-expanded > .collapsible-section,
+.sidebar-nav .section-expanded > p > .collapsible-section {
+    background: rgba(111, 66, 193, 0.18);
+    border-color: rgba(212, 175, 55, 0.35);
+}
+
+.sidebar-nav ul[hidden] {
+    display: none !important;
+}
+
+.sidebar-nav .collapsible-section:focus-visible {
+    outline: 2px solid var(--soft-gold);
+    outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .sidebar-nav .section-chevron,
+    .sidebar-nav .collapsible-section {
+        transition: none;
+    }
+}
+
+
 .sidebar-icon {
     width: 18px;
     margin-right: 10px;
