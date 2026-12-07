@@ -118,51 +118,88 @@ body.close .content {
 
 /* Brand Header / Title */
 .app-name {
-    margin: 12px 0 20px 8px;
+    margin: 18px 0 24px !important;
+    text-align: center;
 }
 
 .app-name-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
     font-family: Consolas, "Courier New", monospace;
-    font-size: 1.15rem;
+    font-size: 1.2rem;
     font-weight: 700;
     color: var(--soft-gold) !important;
     letter-spacing: 1px;
-    text-shadow: 0 0 16px rgba(212, 175, 55, 0.3);
-    transition: opacity 0.2s ease;
+    text-decoration: none;
+    transition: all 0.3s ease;
 }
 
-.app-name-link:hover {
-    opacity: 0.85;
+.app-name-link::before {
+    content: "DA";
+    display: grid;
+    place-items: center;
+    width: 64px;
+    height: 64px;
+    border-radius: 18px;
+    background: linear-gradient(
+        135deg,
+        rgba(111, 66, 193, 0.35),
+        rgba(212, 175, 55, 0.08)
+    );
+    border: 1px solid rgba(212, 175, 55, 0.45);
+    font-size: 28px;
+    box-shadow: 0 0 20px rgba(111, 66, 193, 0.15);
+    transition: all 0.3s ease;
+}
+
+.app-name-link::after {
+    content: "CYBERSECURITY PORTFOLIO";
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: var(--muted);
+}
+
+.app-name-link:hover::before {
+    transform: translateY(-3px);
+    border-color: var(--soft-gold);
+    box-shadow: 0 0 25px rgba(168, 85, 247, 0.35);
 }
 
 /* Modern Minimalist Search Input */
 .search {
-position: relative !important;
+    position: relative !important;
     top: auto !important;
-    margin-top: 80px !important; /* Pushes the input below the floating toggle */
-    margin-bottom: 20px;
+    margin-top: 4px !important;
+    margin-bottom: 18px;
     padding: 0 4px;
-    border-bottom: none;
+    border-bottom: none !important;
 }
 
 .search input {
     width: 100%;
-    background: rgba(255, 255, 255, 0.03);
+    box-sizing: border-box;
+    background: rgba(111, 66, 193, 0.08);
     color: var(--text);
-    border: 1px solid rgba(212, 175, 55, 0.2);
-    border-radius: 8px;
-    padding: 10px 14px;
-    font-size: 0.88rem;
-    transition: all 0.25s ease;
+    border: 1px solid rgba(168, 85, 247, 0.25) !important;
+    border-radius: 12px;
+    padding: 12px 14px;
+    font-size: 0.85rem;
+    transition: all 0.3s ease;
+}
+
+.search input::placeholder {
+    color: var(--muted);
+    opacity: 0.8;
 }
 
 .search input:focus {
-    background: rgba(23, 18, 32, 0.95);
-    border-color: var(--bright-purple);
-    box-shadow: 0 0 12px rgba(168, 85, 247, 0.25);
+    background: rgba(111, 66, 193, 0.12);
+    border-color: var(--soft-gold) !important;
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.15);
     outline: none;
 }
-
 /* Navigation List & Hierarchy */
 .sidebar-nav ul {
     padding-left: 0;
