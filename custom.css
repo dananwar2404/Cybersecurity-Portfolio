@@ -60,9 +60,9 @@ body {
 .frosted-overlay {
     position: absolute;
     inset: 0;
-    background: rgba(13, 11, 20, 0.25);
-    backdrop-filter: blur(2.5px);
-    -webkit-backdrop-filter: blur(2.5px);
+    background: rgba(13, 11, 20, 0.35);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
     pointer-events: none;
 }
 
