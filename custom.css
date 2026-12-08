@@ -176,7 +176,7 @@ body.close .content {
     position: relative !important;
     top: auto !important;
     margin-top: 4px !important;
-    margin-bottom: 18px;
+    margin-bottom: 8px;
     padding: 0 4px;
     border-bottom: none !important;
 }
@@ -374,10 +374,12 @@ body.close .content {
    ========================================= */
 
 .sidebar-toggle {
-    position: fixed !important;
-    ttop: 28px !important;
+position: fixed !important;
+top: 28px !important;
 left: 28px !important;
-    bottom: auto !important;
+bottom: auto !important;
+margin: 0 !important;
+transform: none !important;
     z-index: 10000;
     width: 42px;
     height: 42px;
