@@ -1205,3 +1205,21 @@ border-radius: 16px !important;
     color: #f4d06f !important;
     flex: 0 1 auto;
 }
+/* Professional link icon refinement */
+
+.sidebar .sidebar-profile-links .top-nav-btn {
+    flex: 1;
+    font-size: 12px;
+    padding: 9px 6px;
+    background: rgba(168, 85, 247, 0.06);
+    transition: all 0.25s ease;
+}
+
+.sidebar .sidebar-profile-links .top-nav-btn i {
+    color: #c084fc;
+    font-size: 15px;
+}
+
+.sidebar .sidebar-profile-links .top-nav-btn:hover {
+    box-shadow: 0 0 12px rgba(168, 85, 247, 0.25);
+}
