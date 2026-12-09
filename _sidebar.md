@@ -5,6 +5,7 @@
   Featured Projects
   </span>
 
+  * [<i class="fa-solid fa-shield-halved sidebar-icon"></i> SOCaaS Capstone](/SoCaaS/ "Security Operations Center as a Service")*
   * [<i class="fa-solid fa-shield-halved sidebar-icon"></i> PhishShield AI](AI%20Cybersecurity%20Projects/PhishShield%20AI/)
   * [<i class="fa-solid fa-triangle-exclamation sidebar-icon"></i> Incident Response](Incident%20and%20Malware%20Response/)
   * [<i class="fa-solid fa-virus sidebar-icon"></i> AsyncRAT Analysis](Malware%20Analysis/ "AsyncRAT Malware Analysis")
