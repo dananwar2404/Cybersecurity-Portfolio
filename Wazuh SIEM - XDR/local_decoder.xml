@@ -1,0 +1,6 @@
+<!-- Optional parser for synthetic lab audit messages only. Windows event channels use built-in decoding. -->
+<decoder name="lab-audit">
+  <prematch>^LAB_AUDIT </prematch>
+  <regex>^LAB_AUDIT (\S+) (\S+)$</regex>
+  <order>lab_action,lab_result</order>
+</decoder>

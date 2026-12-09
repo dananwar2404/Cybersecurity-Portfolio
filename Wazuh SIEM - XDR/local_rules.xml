@@ -1,0 +1,27 @@
+<!-- Reconstructed Wazuh 4.x examples; not original lab rules. -->
+<group name="local,windows,lab_defense,">
+  <rule id="100210" level="5">
+    <field name="win.system.eventID">^5157$</field>
+    <description>Windows Filtering Platform blocked a connection</description>
+  </rule>
+  <rule id="100211" level="8">
+    <if_sid>100210</if_sid>
+    <field name="win.eventdata.destPort">^445$</field>
+    <description>Blocked SMB connection; investigate exposure</description>
+  </rule>
+  <rule id="100212" level="9" frequency="10" timeframe="60">
+    <if_matched_sid>100210</if_matched_sid>
+    <same_field>win.eventdata.sourceAddress</same_field>
+    <description>Repeated blocked connections from one source; investigate scan or flood</description>
+  </rule>
+  <rule id="100213" level="10">
+    <field name="win.system.providerName">^Microsoft-Windows-Windows Defender$</field>
+    <field name="win.system.eventID">^1116$</field>
+    <description>Microsoft Defender detected a threat</description>
+  </rule>
+  <rule id="100214" level="5">
+    <field name="win.system.providerName">^Microsoft-Windows-Windows Defender$</field>
+    <field name="win.system.eventID">^1117$</field>
+    <description>Microsoft Defender reported a remediation action; review outcome</description>
+  </rule>
+</group>
