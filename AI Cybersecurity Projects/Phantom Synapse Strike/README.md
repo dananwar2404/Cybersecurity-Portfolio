@@ -41,14 +41,16 @@ From the project directory in a Python environment:
 
 ```bash
 python -m pip install -r requirements.txt
-python -m unittest discover -s tests
+python -m unittest discover
 python server.py
 ```
 
 The server communicates via standard input/output. The included `.mcp.json` is an example project configuration for Claude Code; use the project directory as the working directory and ensure `python` refers to the environment where the dependency is installed. Review the server configuration before approving it in Claude Code.
 
 Example request: “List demo assets, review the simulated findings for demo-linux, and summarize remediation priorities.”
+
 ---
+
 
 ## Source Code
 
