@@ -48,6 +48,73 @@ python server.py
 The server communicates via standard input/output. The included `.mcp.json` is an example project configuration for Claude Code; use the project directory as the working directory and ensure `python` refers to the environment where the dependency is installed. Review the server configuration before approving it in Claude Code.
 
 Example request: “List demo assets, review the simulated findings for demo-linux, and summarize remediation priorities.”
+---
+
+## Source Code
+
+The following files contain the reconstructed implementation of Phantom Synapse Strike.
+
+### MCP Server
+
+<div class="terminal-viewer">
+
+<div class="terminal-header">
+<span class="terminal-dot"></span>
+<span class="terminal-dot"></span>
+<span class="terminal-dot"></span>
+<span class="terminal-title">server.py</span>
+</div>
+
+[server.py](./server.py ':include :type=code')
+
+</div>
+
+### Security Assessment Module
+
+<div class="terminal-viewer">
+
+<div class="terminal-header">
+<span class="terminal-dot"></span>
+<span class="terminal-dot"></span>
+<span class="terminal-dot"></span>
+<span class="terminal-title">lab.py</span>
+</div>
+
+[lab.py](./lab.py ':include :type=code')
+
+</div>
+
+### Unit Testing
+
+<div class="terminal-viewer">
+
+<div class="terminal-header">
+<span class="terminal-dot"></span>
+<span class="terminal-dot"></span>
+<span class="terminal-dot"></span>
+<span class="terminal-title">test_lab.py</span>
+</div>
+
+[test_lab.py](./test_lab.py ':include :type=code')
+
+</div>
+
+### Python Dependencies
+
+<div class="terminal-viewer">
+
+<div class="terminal-header">
+<span class="terminal-dot"></span>
+<span class="terminal-dot"></span>
+<span class="terminal-dot"></span>
+<span class="terminal-title">requirements.txt</span>
+</div>
+
+[requirements.txt](./requirements.txt ':include :type=code')
+
+</div>
+
+---
 
 ## Validation and limitations
 
