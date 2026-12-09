@@ -11,7 +11,20 @@
         const sidebar = document.querySelector(".sidebar-nav");
 
         if (!sidebar) return;
+           const sidebarPanel = document.querySelector(".sidebar");
+    const profileLinks = document.querySelector(".top-nav-actions");
 
+    if (sidebarPanel && profileLinks) {
+      const searchBox = sidebarPanel.querySelector(".search");
+
+      if (searchBox) {
+        sidebarPanel.insertBefore(profileLinks, searchBox);
+      } else {
+        sidebarPanel.prepend(profileLinks);
+      }
+
+      profileLinks.classList.add("sidebar-profile-links");
+    }
         const sections = sidebar.querySelectorAll(".sidebar-section");
 
         sections.forEach(function (section, index) {
