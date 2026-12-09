@@ -6,6 +6,7 @@
   </span>
 
   * [<i class="fa-solid fa-shield-halved sidebar-icon"></i> SOCaaS Capstone](/SoCaaS/ "Security Operations Center as a Service")
+  * [<i class="fa-solid fa-brain sidebar-icon"></i> Phantom Synapse Strike](/AI%20Cybersecurity%20Projects/Phantom%20Synapse%20Strike/)
   * [<i class="fa-solid fa-shield-halved sidebar-icon"></i> PhishShield AI](AI%20Cybersecurity%20Projects/PhishShield%20AI/)
   * [<i class="fa-solid fa-triangle-exclamation sidebar-icon"></i> Incident Response](Incident%20and%20Malware%20Response/)
   * [<i class="fa-solid fa-virus sidebar-icon"></i> AsyncRAT Analysis](Malware%20Analysis/ "AsyncRAT Malware Analysis")
@@ -20,6 +21,7 @@
   * [<i class="fa-solid fa-wave-square sidebar-icon"></i> Network Anomaly Detection](AI%20Cybersecurity%20Projects/Network%20Anomaly%20Detection/)
   * [<i class="fa-solid fa-chart-line sidebar-icon"></i> IBM Watson Fraud Detection](AI%20Cybersecurity%20Projects/Fraud%20Detection%20using%20Watson%20Studio/ "Fraud Detection Using IBM Watson Studio")
   * [<i class="fa-solid fa-brain sidebar-icon"></i> LLM Attack & Defense](AI%20Cybersecurity%20Projects/Attacking%20and%20defending%20LLMs/ "Attacking & Defending LLMs")
+  * [<i class="fa-solid fa-brain sidebar-icon"></i> Phantom Synapse Strike](/AI%20Cybersecurity%20Projects/Phantom%20Synapse%20Strike/)
   * [<i class="fa-solid fa-code-compare sidebar-icon"></i> Algorithm Showdown](AI%20Cybersecurity%20Projects/Algorithm%20Showdown/)
 
 * <span class="sidebar-section blue-section">
