@@ -22,7 +22,7 @@ The diagram is a conceptual reconstruction, not an exported network topology.
 | Windows | Monitored endpoint with Wazuh agent |
 | Kali Linux | Controlled security testing environment |
 | Nmap | Network exposure assessment |
-| Metasploit | Controlled denial-of-service simulation context |
+| Metasploit | Controlled EternalBlue and denial-of-service security testing |
 | Windows Defender Firewall | Custom inbound security rules and host-level mitigation |
 
 ## Testing and validation
