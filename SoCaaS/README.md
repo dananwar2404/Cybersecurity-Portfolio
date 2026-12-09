@@ -23,8 +23,7 @@ My work focused on cloud telemetry integration, identity monitoring, KQL-based v
 
 ## Technical Architecture
 
-![Conceptual SOCaaS architecture](https://dananwar2404.github.io/Cybersecurity-Portfolio/SOCaaS/Architecture/socaas-architecture.svg)
-
+![Conceptual SOCaaS architecture](Architecture/socaas-architecture.svg)
 The architecture illustrates the logical flow of telemetry into a centralized analytics workspace, where detection and investigation workflows provide visibility into security-relevant activity. It is a conceptual representation of the project, not a deployment topology or inventory of actual cloud resources.
 
 ## My Contributions
