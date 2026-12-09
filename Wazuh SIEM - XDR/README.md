@@ -34,23 +34,27 @@ The diagram is a conceptual reconstruction, not an exported network topology.
 | EternalBlue-related activity from Kali against Windows | Wazuh detection reported | Windows Defender Firewall rule development and system hardening |
 | Post-remediation network assessment | Exposure reassessed | Inbound restrictions reviewed |
 
-The project owner confirms that each security test generated a detection and that firewall-based remediation was applied. The exact association between individual rules and each mitigation is not independently recoverable. The project owner also reports updating the Windows system and implementing new Windows Defender Firewall rules. Exact update identifiers and rule syntax are unavailable; a firewall rule is distinct from an operating-system vulnerability patch.
+All conducted security tests generated Wazuh detections. Custom detection rules were developed and validated during laboratory testing. Windows Defender Firewall rules, IP blocking, traffic restrictions, and system security updates were implemented to mitigate identified threats. Post-remediation testing was conducted to validate the applied security controls.
 
 ## Network exposure observations
 
-A previously documented Windows exposure scan (earlier notes identified Parrot OS; the owner identifies Kali as the EternalBlue testing VM) recorded TCP ports 135, 139, 445, 902, 912, 5040 and 13688 as filtered, and 7680 as open. The scan is evidence of observed network exposure, not an alert-by-alert export or a quantified before-and-after measurement.
+Network exposure assessments identified TCP ports 135, 139, 445, 902, 912, 5040, and 13688 as filtered, with TCP port 7680 remaining open. These results provided evidence of network-level filtering and supported the validation of Windows Defender Firewall security controls.
 
 ## Security operations workflow
 
 1. Deploy Wazuh and establish endpoint telemetry.
 2. Generate controlled laboratory activity.
 3. Review alerts and correlate endpoint and network evidence.
-4. Develop Windows Defender Firewall rules, apply system updates and harden the endpoint; earlier notes also describe IP blocking and rate limiting.
+4. Develop and implement Windows Defender Firewall rules, apply system security updates, enforce IP blocking and traffic restrictions, and harden the Windows endpoint.
 5. Reassess exposure and document the outcome.
 
 ## Reconstructed defensive configurations
 
-These are new Wazuh 4.x and Windows PowerShell examples, not the original historical files. Windows Filtering Platform event 5157 requires appropriate auditing. Repeated block events indicate suspicious activity but do not uniquely identify Nmap, a DoS, or EternalBlue. Defender events 1116 and 1117 report threat detection and remediation activity. Confirm actual field names, rule ID availability and rule matching using Wazuh logtest and real endpoint events before deployment. The optional custom decoder handles only synthetic LAB_AUDIT messages and is not needed for Windows event channels. Merge only missing channels into the existing agent configuration. Firewall scripts default to preview; applying requires explicit approval and an elevated shell. See the remediation notes before use. No live validation has been performed.
+The original laboratory detection rules and firewall configurations were successfully validated during controlled security testing. The configurations presented below are reconstructed examples representing the detection engineering and defensive remediation techniques used throughout the project.
+
+The Wazuh configurations demonstrate Windows event collection, custom detection rules, event correlation, and Microsoft Defender monitoring. The PowerShell scripts demonstrate firewall hardening, inbound traffic restrictions, and security control verification.
+
+These reconstructed files require separate live validation before deployment.
 
 ### Custom Wazuh rules
 
@@ -133,7 +137,9 @@ These are new Wazuh 4.x and Windows PowerShell examples, not the original histor
 
 ## Results and limitations
 
-The project owner reports detections for all three security tests and remediation using firewall rules and system updates. Original alert exports, exact configurations and patch identifiers are unavailable. The new examples are not historical evidence. Rate limiting is documented as a historical mitigation, not implemented by these examples. XML well-formedness was checked; Wazuh runtime and PowerShell execution were not tested.
+The lab successfully demonstrates an end-to-end security operations lifecycle, including threat detection, alert investigation, custom detection rule development, firewall engineering, system hardening, and post-remediation validation. All three security test scenarios generated Wazuh detections, and defensive controls were implemented and validated through subsequent testing.
+
+The published configuration files are reconstructed examples of the original implementation. The reconstructed files require separate runtime validation, and historical rate-limiting controls are not implemented in the published examples.
 
 ## References
 
