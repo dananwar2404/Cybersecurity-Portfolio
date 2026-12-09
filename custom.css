@@ -1186,3 +1186,22 @@ border-radius: 16px !important;
     border-color: #d4af37;
     transform: translateY(-2px);
 }
+/* Sidebar professional link visibility */
+
+.sidebar .sidebar-profile-links {
+    visibility: visible !important;
+    opacity: 1 !important;
+    height: auto !important;
+    min-height: 36px;
+    overflow: visible !important;
+    z-index: 10 !important;
+}
+
+.sidebar .sidebar-profile-links .top-nav-btn {
+    display: inline-flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: static !important;
+    color: #f4d06f !important;
+    flex: 0 1 auto;
+}
