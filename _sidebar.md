@@ -34,7 +34,7 @@
   * [<i class="fa-solid fa-lock sidebar-icon"></i> Secure Communications](/Blue%20Team/Secure%20Communications/)
   * [<i class="fa-solid fa-server sidebar-icon"></i> System Hardening](/Blue%20Team/System%20Hardening/)
   * [<i class="fa-solid fa-id-card sidebar-icon"></i> Identity & Access (IAM)](/Blue%20Team/Identity%20and%20Access%20Management/ "Identity & Access Management")
- * [<i class="fa-solid fa-shield-halved sidebar-icon"></i> Wazuh SIEM/XDR](/Wazuh%20SIEM%20-%20XDR/)
+  * [<i class="fa-solid fa-shield-halved sidebar-icon"></i> Wazuh SIEM/XDR](/Wazuh%20SIEM%20-%20XDR/)
 
 * <span class="sidebar-section red-section">
   <i class="fa-solid fa-bolt sidebar-icon"></i>
