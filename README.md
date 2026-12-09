@@ -31,11 +31,12 @@
 </div>
 <h2>Technical Skills</h2>
 <div class="ph-skills">
+<div><h3>AI Security &amp; Agentic Automation</h3><div class="ph-tags"><span>Model Context Protocol (MCP)</span><span>Claude Code</span><span>FastMCP</span><span>Agentic AI</span><span>LLM Tool Integration</span><span>AI Security Automation</span></div></div>
   <div><h3>Security Operations</h3><div class="ph-tags"><span>Microsoft Sentinel</span><span>Wazuh</span><span>Defender XDR</span><span>Splunk</span><span>KQL</span><span>Incident Response</span><span>Threat Hunting</span><span>Malware Analysis</span><span>Digital Forensics</span><span>Risk Management</span></div></div>
   <div><h3>Cloud &amp; Identity</h3><div class="ph-tags"><span>Azure</span><span>Entra ID</span><span>RBAC</span><span>Log Analytics</span></div></div>
   <div><h3>Programming &amp; Scripting</h3><div class="ph-tags"><span>Python</span><span>SQL</span><span>JavaScript</span><span>TypeScript</span><span>PowerShell</span><span>Bash</span></div></div>
   <div><h3>AI &amp; Machine Learning</h3><div class="ph-tags"><span>Gemini</span><span>TensorFlow.js</span><span>IBM Watson Studio</span><span>Prompt Engineering</span></div></div>
-  <div><h3>Tools &amp; Systems</h3><div class="ph-tags"><span>Wireshark</span><span>Nmap</span><span>Burp Suite</span><span>WPScan</span><span>ANY.RUN</span><span>Git</span><span>Linux</span><span>Windows</span><span>Network Analysis</span></div></div>
+ <div><h3>Tools &amp; Systems</h3><div class="ph-tags"><span>Wireshark</span><span>Nmap</span><span>Metasploit</span><span>Burp Suite</span><span>WPScan</span><span>ANY.RUN</span><span>Git</span><span>Kali Linux</span><span>Linux</span><span>Windows</span><span>Network Analysis</span></div></div>
   <div><h3>Frameworks</h3><div class="ph-tags"><span>MITRE ATT&amp;CK</span><span>NIST RMF</span><span>OWASP Top 10</span></div></div>
 </div>
 <h2>Certifications &amp; Credentials</h2>
