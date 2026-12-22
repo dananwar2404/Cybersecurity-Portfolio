@@ -60,3 +60,12 @@
   * [<i class="fa-solid fa-image sidebar-icon"></i> Steganography & Media](/Digital%20Forensics/Steganography%20and%20media%20Forensics/ "Steganography & Media Forensics")
 
 
+
+* Contact
+  * [anwarm.240401@gmail.com](mailto:anwarm.240401@gmail.com)
+  * [LinkedIn](https://www.linkedin.com/in/mohammed-daniyal-anwar)
+  * [GitHub](https://github.com/dananwar2404)
+
+
+
+
