@@ -18,7 +18,7 @@ I'm Mohammed Daniyal Anwar, a Ferris State University graduate based in Big Rapi
 
 ### Education
 
-**Ferris State University** — B.S. Information Security and Intelligence (2023–2026), concentration in AI, Digital Forensics & Penetration Testing. Graduated December 18, 2026. College of Business Dean's List, Spring 2026.
+**Ferris State University** — B.S. Information Security and Intelligence (2022–2026), concentration in AI, Digital Forensics & Penetration Testing. Graduated December 18, 2026. Multiple-time College of Business Dean's List recipient.
 
 <h2 id="featured-projects">Featured Projects</h2>
 <p class="ph-kicker">Explore selected investigations and security solutions.</p>
