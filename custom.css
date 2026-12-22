@@ -716,7 +716,7 @@ body.boot-active {
     opacity: 0;
     transform: translateY(-18px);
     filter: blur(4px);
-    animation: daniyal-fade .8s ease forwards;
+    animation: daniyal-fade .62s ease forwards;
     text-shadow: 0 0 6px rgba(244,197,66,.25), 0 0 14px rgba(244,197,66,.12);
 }
 
@@ -724,7 +724,7 @@ body.boot-active {
     opacity: 0;
     transform: translateY(18px);
     filter: blur(4px);
-    animation: anwar-fade .8s ease .55s forwards;
+    animation: anwar-fade .62s ease .42s forwards;
     text-shadow: 0 0 6px rgba(244,197,66,.25), 0 0 14px rgba(244,197,66,.12);
 }
 
@@ -743,7 +743,7 @@ body.boot-active {
     font-weight: 700;
     letter-spacing: 8px;
     text-transform: uppercase;
-    animation: subtitle-fade .7s ease 1.15s forwards;
+    animation: subtitle-fade .54s ease .88s forwards;
 }
 
 .boot-output {
@@ -807,7 +807,7 @@ body.boot-active {
 
 .terminal-cursor {
     color: #f4c542;
-    animation: bootCursor 0.8s steps(1) infinite;
+    animation: bootCursor 0.62s steps(1) infinite;
 }
 
 @keyframes bootCursor { 50% { opacity: 0; } }
@@ -833,13 +833,13 @@ body.boot-active {
 #black-hole-transition.expand {
     opacity: 1;
     transform: translate(-50%, -50%) scale(180);
-    transition: transform 0.65s cubic-bezier(.75, 0, .25, 1), opacity 0.1s linear;
+    transition: transform 0.5s cubic-bezier(.75, 0, .25, 1), opacity 0.08s linear;
 }
 
 #black-hole-transition.collapse {
     opacity: 1;
     transform: translate(-50%, -50%) scale(0);
-    transition: transform 0.7s cubic-bezier(.4, 0, .2, 1);
+    transition: transform 0.54s cubic-bezier(.4, 0, .2, 1);
 }
 
 .boot-terminal.sucked-in .boot-logo,
@@ -850,14 +850,14 @@ body.boot-active {
     opacity: 0;
     transform: scale(0.02) rotate(8deg);
     filter: blur(8px);
-    transition: opacity 0.4s ease, transform 0.4s cubic-bezier(.7, 0, .3, 1), filter 0.4s ease;
+    transition: opacity 0.31s ease, transform 0.31s cubic-bezier(.7, 0, .3, 1), filter 0.31s ease;
 }
 
 .boot-terminal.sucked-in {
     border-color: transparent;
     box-shadow: none;
     transform: scale(0.94);
-    transition: transform 0.45s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    transition: transform 0.35s ease, border-color 0.23s ease, box-shadow 0.23s ease;
 }
 
 /* =========================================
