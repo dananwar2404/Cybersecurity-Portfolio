@@ -51,8 +51,8 @@
             particles.push({
                 x: Math.random() * width,
                 y: Math.random() * height,
-                vx: (Math.random() - 0.5) * 0.65,
-                vy: (Math.random() - 0.5) * 0.65,
+                vx: (Math.random() - 0.5) * 0.85,
+                vy: (Math.random() - 0.5) * 0.85,
                 radius: Math.random() * 2 + 1.5,
                 color: colors[Math.floor(
                     Math.random() * colors.length
