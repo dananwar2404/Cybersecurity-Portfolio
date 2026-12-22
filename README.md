@@ -11,6 +11,15 @@
   <div><strong>07</strong><span>Completed credentials</span></div>
   <div><strong>06</strong><span>Programming &amp; scripting languages</span></div>
 </div>
+
+## About Me
+
+I'm Mohammed Daniyal Anwar, a Ferris State University graduate based in Big Rapids, Michigan. My focus is threat detection, incident response, cloud security, and endpoint defense, alongside hands-on IT support and desktop support.
+
+### Education
+
+**Ferris State University** — B.S. Information Security and Intelligence (2023–2026), concentration in AI, Digital Forensics & Penetration Testing. Graduated December 18, 2026. College of Business Dean's List, Spring 2026.
+
 <h2 id="featured-projects">Featured Projects</h2>
 <p class="ph-kicker">Explore selected investigations and security solutions.</p>
 <div class="ph-filters" role="group" aria-label="Filter featured projects">
