@@ -546,7 +546,7 @@ transform: none !important;
 .markdown-section table {
     width: 100%;
     max-width: 100%;
-    margin: 28px 0; display: table;
+    margin: 28px 0; display: table !important;
     border-collapse: separate; border-spacing: 0;
     background: var(--panel);
     border: 1px solid rgba(212, 175, 55, 0.14); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
@@ -584,7 +584,7 @@ transform: none !important;
     font-weight: 700;
 }
 
-.markdown-section table tbody tr:hover { background: rgba(212, 175, 55, 0.08) !important; } .markdown-section table tr:last-child td { border-bottom: none !important; } @media (max-width: 768px) { .markdown-section table { display: block; width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; } .markdown-section th, .markdown-section td { white-space: nowrap; } } .terminal-header {
+.markdown-section table tbody tr:hover { background: rgba(212, 175, 55, 0.08) !important; } .markdown-section table tr:last-child td { border-bottom: none !important; } @media (max-width: 768px) { .markdown-section table { display: block !important; width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; } .markdown-section th, .markdown-section td { white-space: nowrap; } } .terminal-header {
     display: flex;
     align-items: center;
     min-height: 44px;
