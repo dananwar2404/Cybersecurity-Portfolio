@@ -544,25 +544,25 @@ transform: none !important;
    ========================================= */
 
 .markdown-section table {
-    width: fit-content;
+    width: 100%;
     max-width: 100%;
-    margin: 35px auto;
-    border-collapse: collapse;
+    margin: 28px 0;
+    border-collapse: separate; border-spacing: 0;
     background: var(--panel);
-    border: 1px solid rgba(212,175,55,.25);
+    border: 1px solid rgba(212, 175, 55, 0.14); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
     border-radius: 10px;
     overflow: hidden;
 }
 
 .markdown-section th,
 .markdown-section td {
-    padding: 14px 20px;
-    white-space: nowrap;
+    padding: 12px 14px; text-align: left; vertical-align: top; line-height: 1.55; border: none !important; border-bottom: 1px solid rgba(212, 175, 55, 0.10) !important;
+    white-space: normal; overflow-wrap: break-word;
 }
 
 .markdown-section th {
     text-align: center;
-    background: rgba(111, 66, 193, 0.28) !important;
+    background: rgba(111, 66, 193, 0.38) !important; text-align: left !important; text-transform: uppercase; font-size: 0.78em; letter-spacing: 0.08em; font-weight: 700; border-bottom: 1px solid rgba(212, 175, 55, 0.22) !important;
     color: var(--soft-gold) !important;
 }
 
@@ -571,7 +571,7 @@ transform: none !important;
 }
 
 .markdown-section table tr:nth-child(2n) {
-    background: rgba(111, 66, 193, 0.12) !important;
+    background: rgba(111, 66, 193, 0.07) !important;
 }
 
 .markdown-section table td {
@@ -584,7 +584,7 @@ transform: none !important;
     font-weight: 700;
 }
 
-.terminal-header {
+.markdown-section table tbody tr:hover { background: rgba(212, 175, 55, 0.08) !important; } .markdown-section table tr:last-child td { border-bottom: none !important; } @media (max-width: 768px) { .markdown-section table { display: block; width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; } .markdown-section th, .markdown-section td { white-space: nowrap; } } .terminal-header {
     display: flex;
     align-items: center;
     min-height: 44px;
