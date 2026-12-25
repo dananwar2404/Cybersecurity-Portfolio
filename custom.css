@@ -546,7 +546,7 @@ transform: none !important;
 .markdown-section table {
     width: 100%;
     max-width: 100%;
-    margin: 28px 0;
+    margin: 28px 0; display: table;
     border-collapse: separate; border-spacing: 0;
     background: var(--panel);
     border: 1px solid rgba(212, 175, 55, 0.14); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
