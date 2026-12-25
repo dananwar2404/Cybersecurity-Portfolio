@@ -7,6 +7,7 @@
 
   * [<i class="fa-solid fa-shield-halved sidebar-icon"></i> SOCaaS Capstone](/SoCaaS/ "Security Operations Center as a Service")
   * [<i class="fa-solid fa-shield-halved sidebar-icon"></i> Wazuh SIEM/XDR](/Wazuh%20SIEM%20-%20XDR/)
+  * [<i class="fa-solid fa-bug sidebar-icon"></i> Vulnerability Management Lifecycle](/Vulnerability%20Management%20Lifecycle/)
   * [<i class="fa-solid fa-brain sidebar-icon"></i> Phantom Synapse Strike](/AI%20Cybersecurity%20Projects/Phantom%20Synapse%20Strike/)
   * [<i class="fa-solid fa-shield-halved sidebar-icon"></i> PhishShield AI](AI%20Cybersecurity%20Projects/PhishShield%20AI/)
   * [<i class="fa-solid fa-triangle-exclamation sidebar-icon"></i> Incident Response](Incident%20and%20Malware%20Response/)
