@@ -42,8 +42,8 @@ I'm Mohammed Daniyal Anwar, a Ferris State University graduate based in Big Rapi
 <h2>Technical Skills</h2>
 <div class="ph-skills">
 <div><h3>AI Security &amp; Agentic Automation</h3><div class="ph-tags"><span>Model Context Protocol (MCP)</span><span>Claude Code</span><span>FastMCP</span><span>Agentic AI</span><span>LLM Tool Integration</span><span>AI Security Automation</span></div></div>
-  <div><h3>Security Operations</h3><div class="ph-tags"><span>Microsoft Sentinel</span><span>Wazuh</span><span>Defender XDR</span><span>Splunk</span><span>KQL</span><span>Incident Response</span><span>Threat Hunting</span><span>Malware Analysis</span><span>Digital Forensics</span><span>Risk Management</span></div></div>
-  <div><h3>Cloud &amp; Identity</h3><div class="ph-tags"><span>Azure</span><span>Entra ID</span><span>RBAC</span><span>Log Analytics</span></div></div>
+  <div><h3>Security Operations</h3><div class="ph-tags"><span>Microsoft Sentinel</span><span>Wazuh</span><span>Defender XDR</span><span>Splunk</span><span>KQL</span><span>Incident Response</span><span>Threat Hunting</span><span>Malware Analysis</span><span>Digital Forensics</span><span>Risk Management</span><span>Vulnerability Management</span><span>Threat Intelligence</span></div></div>
+  <div><h3>Cloud &amp; Identity</h3><div class="ph-tags"><span>Azure</span><span>Entra ID</span><span>RBAC</span><span>Log Analytics</span><span>Active Directory</span><span>Microsoft 365</span><span>Intune</span></div></div>
   <div><h3>Programming &amp; Scripting</h3><div class="ph-tags"><span>Python</span><span>SQL</span><span>JavaScript</span><span>TypeScript</span><span>PowerShell</span><span>Bash</span></div></div>
   <div><h3>AI &amp; Machine Learning</h3><div class="ph-tags"><span>Gemini</span><span>TensorFlow.js</span><span>IBM Watson Studio</span><span>Prompt Engineering</span></div></div>
  <div><h3>Tools &amp; Systems</h3><div class="ph-tags"><span>Wireshark</span><span>Nmap</span><span>Metasploit</span><span>Burp Suite</span><span>WPScan</span><span>ANY.RUN</span><span>Git</span><span>Kali Linux</span><span>Linux</span><span>Windows</span><span>Network Analysis</span></div></div>
@@ -51,6 +51,6 @@ I'm Mohammed Daniyal Anwar, a Ferris State University graduate based in Big Rapi
 </div>
 <h2>Certifications &amp; Credentials</h2>
 <div class="ph-credentials">
-  <div><strong>AWS Certified Cloud Practitioner</strong><span>2026</span></div><div><strong>Google Cybersecurity Professional Certificate</strong><span>2026</span></div><div><strong>Qualys VMDR</strong><span>2026</span></div><div><strong>Qualys PCI Compliance</strong><span>2026</span></div><div><strong>Cisco Junior Cybersecurity Analyst</strong><span>2026</span></div><div><strong>Fortinet Certified Associate – FortiGate Operator</strong><span>2024</span></div><div><strong>ISO/IEC 27001 Information Security Associate</strong><span>2024</span></div><div><strong>CompTIA Security+</strong><span>In progress</span></div>
+  <div><strong>AWS Certified Cloud Practitioner</strong><span>2026</span></div><div><strong>Google Cybersecurity Professional Certificate</strong><span>2026</span></div><div><strong>Qualys VMDR</strong><span>2026</span></div><div><strong>Qualys PCI Compliance</strong><span>2026</span></div><div><strong>Cisco Junior Cybersecurity Analyst</strong><span>2026</span></div><div><strong>Fortinet Certified Associate – FortiGate Operator</strong><span>2024</span></div><div><strong>ISO/IEC 27001 Information Security Associate</strong><span>2024</span></div><div><strong>CompTIA Security+</strong><span>In progress</span></div><div><strong>EC-Council Certified Ethical Hacker (CEH)</strong><span>In progress</span></div>
 </div>
 </div>
